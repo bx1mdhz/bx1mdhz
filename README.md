@@ -14,12 +14,10 @@
 
 ### 👨‍💻 About me
 
-- 🎓 **BTS 2026** — Computer Systems & Networks, Al Idrissi, Agadir
 - 🛡️ Building **Cyscope** — a real cybersecurity risk & vulnerability management platform
 - 🔍 Built a **WordPress Security Auditor** in Python — real CVE lookup, 0–100 score
 - 🐍 Python · Flask · Linux · SQL · Nmap · Wireshark · Metasploit
 - 🎯 Goal: my own cybersecurity company, protecting the world
-- ⚽ Ultras Imazighen — Hassania Agadir 🤍❤️
 
 ---
 
