@@ -23,10 +23,8 @@
 class BX1MDHZ:
     def __init__(self):
         self.name = "BX1MDHZ"
-        self.location = "Agadir, Morocco"
         self.focus = ["Cybersecurity", "Python", "WordPress Security"]
         self.current_project = "Cyscope — Risk & Vulnerability Management Platform"
-        self.goal = "My own cybersecurity company, protecting the world"
 
     def work(self):
         return "Build real tools. Find real vulnerabilities. Fix them."
@@ -35,7 +33,6 @@ class BX1MDHZ:
 - 🛡️ Building **Cyscope** — a real cybersecurity risk & vulnerability management platform
 - 🔍 Built a **WordPress Security Auditor** in Python — real CVE lookup, 0–100 score
 - 🐍 Python · Flask · Linux · SQL · Nmap · Wireshark · Metasploit
-- 🎯 Goal: my own cybersecurity company, protecting the world
 - 💼 Open for freelance work — Fiverr, Python scripts & website security
 
 ---
