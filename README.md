@@ -1,7 +1,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:00ff88,100:0d1117&height=220&section=header&text=BX1MDHZ&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=%3E%20Cybersecurity%20%7C%20Python%20%7C%20WordPress%20Security&descAlignY=55&descSize=22" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=2500&pause=900&color=00FF88&center=true&vCenter=true&width=650&lines=%24+whoami+%E2%86%92+BX1MDHZ;%24+Cybersecurity+Student;%24+Python+Developer;%24+WordPress+Security+Auditor;%24+Builder+of+Cyscope;%24+From+Agadir%2C+Morocco+%F0%9F%87%B2%F0%9F%87%A6" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=2500&pause=900&color=00FF88&center=true&vCenter=true&width=650&lines=%24+whoami+%E2%86%92+BX1MDHZ;%24+Cybersecurity+Student;%24+Python+Developer;%24+WordPress+Security+Auditor;%24+Builder+of+Cyscope" alt="Typing animation" />
 </p>
 
 <p align="center">
